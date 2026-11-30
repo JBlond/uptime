@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="uptime/uptime.vcxproj" Id="ab2fee2b-f86c-4fb0-9cff-13556228b16f" />
+</Solution>
